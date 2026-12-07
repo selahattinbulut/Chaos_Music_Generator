@@ -16,7 +16,7 @@ An interactive desktop studio for numerically solving chaotic ODEs, discrete map
   * `1d_map` — 1D Ayrık Harita / 1D Discrete Map: Lojistik Harita, Sinüs Haritası
   * `2d_map` — 2D Ayrık Harita / 2D Discrete Map: Hénon Haritası
   * `1d_func` — 1D Zaman Fonksiyonu / 1D Time Function `x(t)`: Saf Sinüs, Harmonikli Sinüs vb.
-* **Harici Sistem Dosyası (`sistemler.txt`):** Yeni denklemleri ve başlangıç şartlarını metin dosyasından kolayca ekleyip **Yenile / Reload** veya arayüzden **Kaydet / Save** ile saklayabilirsin.
+* **Harici Sistem Dosyası (`systems.txt`):** Yeni denklemleri ve başlangıç şartlarını metin dosyasından kolayca ekleyip **Yenile / Reload** veya arayüzden **Kaydet / Save** ile saklayabilirsin.
 * **Yüksek Performans / High Performance:** Büyük adım sayılarında önbellekli **Numba JIT (`nogil=True`)**, 1D fonksiyonlarda vektörel **NumPy**, arka planda çalışan ses sentezi (`QThread`) ve FFT hesaplama.
 * **Ses Sentezi & Stereo Mikser:** Doğrudan Dalga Formu (Direct PCM) ve FM Sentez, DC offset temizleme, otomatik normalizasyon, kanal bazlı aç/kapa, ses seviyesi, stereo pan ve **WAV** dışa aktarma.
 * **Canlı Grafikler / Interactive Plots:** Seçilebilir çalma bölgesi, oynatma imleci, kanal filtrelemeli zaman serisi, 2D / 1D gecikmeli faz portresi ve FFT spektrumu.
@@ -40,9 +40,9 @@ python chaos_music_generator.py
 
 ---
 
-## `sistemler.txt` ile Yeni Sistem Ekleme / Adding Custom Systems
+## `systems.txt` ile Yeni Sistem Ekleme / Adding Custom Systems
 
-`sistemler.txt` dosyasına aşağıdaki formatta yeni bir bölüm ekleyip arayüzdeki **Yenile (Reload)** butonuna basman yeterlidir:
+`systems.txt` dosyasına aşağıdaki formatta yeni bir bölüm ekleyip arayüzdeki **Yenile (Reload)** butonuna basman yeterlidir:
 
 ```ini
 [Benim Sistemim]
