@@ -35,7 +35,7 @@ pip install -r requirements.txt
 ## Çalıştırma / Usage
 
 ```bash
-python untitled0.py
+python chaos_music_generator.py
 ```
 
 ---
