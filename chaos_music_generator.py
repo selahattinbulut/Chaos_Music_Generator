@@ -47,7 +47,7 @@ MAX_PHASE_PLOT_POINTS = 8000
 NUMBA_STEP_THRESHOLD = 25000
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__)) if "__file__" in globals() else os.getcwd()
-PRESETS_FILE = os.path.join(BASE_DIR, "sistemler.txt")
+PRESETS_FILE = os.path.join(BASE_DIR, "systems.txt")
 
 SYSTEM_TYPES = ("3d_ode", "2d_ode", "1d_map", "2d_map", "1d_func")
 
@@ -235,7 +235,7 @@ TRANSLATIONS = {
         "err_file_title": "Dosya Hatası",
         "err_file_body": "Dosya okunamadı/yazılamadı:\n{err}",
         "save_preset_title": "Sistemi Dosyaya Kaydet",
-        "save_preset_prompt": "Yeni sistemin adını girin (sistemler.txt dosyasına eklenir):",
+        "save_preset_prompt": "Yeni sistemin adını girin (systems.txt dosyasına eklenir):",
         "save_wav_title": "WAV Dosyası Kaydet",
         "err_param_fmt": "Geçersiz parametre formatı: '{part}' (Örn: a=10)",
         "phase_1d_item": "x[n] - x[n+1] (Gecikme)",
@@ -309,7 +309,7 @@ TRANSLATIONS = {
         "err_file_title": "File Error",
         "err_file_body": "Could not read/write file:\n{err}",
         "save_preset_title": "Save System to File",
-        "save_preset_prompt": "Enter a name for this system (saved to sistemler.txt):",
+        "save_preset_prompt": "Enter a name for this system (saved to systems.txt):",
         "save_wav_title": "Export WAV File",
         "err_param_fmt": "Invalid parameter format: '{part}' (e.g. a=10)",
         "phase_1d_item": "x[n] - x[n+1] (Delay)",
@@ -318,7 +318,7 @@ TRANSLATIONS = {
 
 
 # =============================================================================
-# METİN DOSYASINDAN SİSTEM OKUMA / KAYDETME (sistemler.txt)
+# METİN DOSYASINDAN SİSTEM OKUMA / KAYDETME (systems.txt)
 # =============================================================================
 def ensure_presets_file(path: str = PRESETS_FILE):
     if not os.path.exists(path):
